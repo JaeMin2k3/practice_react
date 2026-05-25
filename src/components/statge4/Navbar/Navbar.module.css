@@ -1,0 +1,159 @@
+/* Tư tưởng 1: Container chính */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+
+    /* Layout */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    /* Khoảng cách */
+    padding: 12px 32px;
+
+    /* Màu sắc (ví dụ dark theme) */
+    background-color: #1e293b;
+    border-bottom: 1px solid #334155;
+
+    /* Shadow nhẹ */
+    box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1);
+}
+
+/* Tư tưởng 2: Logo bên trái */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+.logoIcon {
+    font-size: 24px;
+}
+
+/* Tư tưởng 3: Phần bên phải (menu + user) */
+.rightSection {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Tư tưởng 4: User info container */
+.userInfo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Tư tưởng 5: Avatar (lấy chữ cái đầu) */
+.avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #3b82f6;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+
+    /* Hiệu ứng hover nhẹ */
+    transition: transform 0.2s;
+}
+
+.avatar:hover {
+    transform: scale(1.05);
+}
+
+/* Tư tưởng 6: Text username */
+.welcomeText {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+.userName {
+    color: white;
+    font-weight: 600;
+}
+
+/* Tư tưởng 7: Buttons (đăng xuất, đăng nhập, đăng ký) */
+.logoutBtn {
+    padding: 6px 16px;
+    background-color: #ef4444;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+
+    transition: background-color 0.2s;
+}
+
+.logoutBtn:hover {
+    background-color: #dc2626;
+}
+
+.authBtn {
+    padding: 6px 16px;
+    background-color: transparent;
+    color: #cbd5e1;
+    border: 1px solid #475569;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+
+    transition: all 0.2s;
+}
+
+.authBtn:hover {
+    background-color: #334155;
+    color: white;
+    border-color: #64748b;
+}
+
+/* Đặc biệt cho nút Đăng nhập (có thể khác màu) */
+.loginBtn {
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+}
+
+.loginBtn:hover {
+    background-color: #2563eb;
+}
+
+/* Tư tưởng 8: Responsive (mobile) */
+@media (max-width: 640px) {
+    .navbar {
+        padding: 12px 16px;
+    }
+
+    .welcomeText {
+        display: none;
+        /* Ẩn text "Xin chào" trên mobile */
+    }
+
+    .userName {
+        display: none;
+        /* Ẩn tên user trên mobile, chỉ giữ avatar */
+    }
+
+    .authBtn,
+    .logoutBtn {
+        padding: 4px 12px;
+        font-size: 12px;
+    }
+
+    .rightSection {
+        gap: 12px;
+    }
+}
